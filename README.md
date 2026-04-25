@@ -4,7 +4,7 @@ A modern and visually engaging **landing page** built using **HTML, CSS, JavaScr
 
 ## 🚀 Live Demo
 
-👉 
+👉  https://vaishnavi1539.github.io/wizardz-landing-page/
 
 ## 🛠️ Tech Stack
 
